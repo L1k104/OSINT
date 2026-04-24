@@ -1,0 +1,21 @@
+{
+  "name": "datatrace",
+  "version": "0.1.0",
+  "description": "Local terminal UI for fictional game datasets.",
+  "type": "module",
+  "scripts": {
+    "check": "node --check bin/datatrace.js && node --check scripts/prepare-db.js && node --check scripts/setup-windows.js",
+    "db:prepare": "node scripts/prepare-db.js",
+    "setup:windows": "node scripts/setup-windows.js"
+  },
+  "bin": {
+    "datatrace": "./bin/datatrace.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "read-excel-file": "^9.0.6"
+  }
+}
